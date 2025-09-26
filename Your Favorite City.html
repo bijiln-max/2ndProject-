@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<!-- saved from url=(0049)file:///C:/Users/bijil/OneDrive/Desktop/city.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Favorite City — Project</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="./Your Favorite City_files/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    /* Small custom styles */
+    .hero {
+      background: linear-gradient(120deg, rgba(0,123,255,0.08), rgba(40,167,69,0.04));
+      padding: 3rem 1rem;
+      border-radius: .5rem;
+    }
+    .card-img-top { height: 180px; object-fit: cover; }
+    .map-wrapper { min-height: 320px; }
+    .chip {
+      display:inline-block; padding: .25rem .6rem; border-radius: 999px; background:#f1f1f1; margin-right:.4rem;
+    }
+    /* Keep footer sticky to bottom on short pages */
+    body { display:flex; flex-direction:column; min-height:100vh; }
+    main { flex:1 0 auto; }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="file:///C:/Users/bijil/OneDrive/Desktop/city.html#">MyCityGuide</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="file:///C:/Users/bijil/OneDrive/Desktop/city.html#intro">Introduction</a></li>
+          <li class="nav-item"><a class="nav-link" href="file:///C:/Users/bijil/OneDrive/Desktop/city.html#attractions">Attractions</a></li>
+          <li class="nav-item"><a class="nav-link" href="file:///C:/Users/bijil/OneDrive/Desktop/city.html#restaurants">Restaurants</a></li>
+          <li class="nav-item"><a class="nav-link" href="file:///C:/Users/bijil/OneDrive/Desktop/city.html#things">Things to Do</a></li>
+          <li class="nav-item"><a class="nav-link" href="file:///C:/Users/bijil/OneDrive/Desktop/city.html#events">Local Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="file:///C:/Users/bijil/OneDrive/Desktop/city.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-4">
+    <!-- HERO / INTRO -->
+    <section id="intro" class="hero mb-4">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <h1 class="display-6">Discover <span id="city-name">Bengaluru</span></h1>
+          <p class="lead mb-2">A compact guide to landmarks, top restaurants, attractions and events in your favorite city.</p>
+          <p class="mb-0 small text-muted">
+            Quick facts: Population (approx) • Regional cuisine • Languages • Best time to visit.
+          </p>
+        </div>
+        <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+          <div class="d-inline-block text-center">
+            <img alt="city" src="./Your Favorite City_files/612-220x140.jpg" class="img-fluid rounded shadow-sm">
+            <div class="small text-muted mt-2">Representative city image</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES / ATTRACTIONS -->
+    <section id="attractions" class="mb-5">
+      <div class="d-flex align-items-center mb-3">
+        <h2 class="h4 mb-0">Top Attractions</h2>
+        <small class="text-muted ms-3">Images, short descriptions and map links</small>
+      </div>
+
+      <div class="row g-3">
+        <!-- Attraction card -->
+        <div class="col-md-4">
+          <article class="card h-100">
+            <img src="./Your Favorite City_files/468-800x600.jpg" class="card-img-top" alt="Attraction 1">
+            <div class="card-body">
+              <h5 class="card-title">Lalbagh Botanical Garden</h5>
+              <p class="card-text small">Historic botanical garden featuring a glasshouse, diverse flora and seasonal events.</p>
+              <a class="btn btn-sm btn-outline-primary" href="file:///C:/Users/bijil/OneDrive/Desktop/city.html#map" onclick="focusMap(12.9507,77.5848)">Show on map</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-4">
+          <article class="card h-100">
+            <img src="./Your Favorite City_files/900-800x600.jpg" class="card-img-top" alt="Attraction 2">
+            <div class="card-body">
+              <h5 class="card-title">Cubbon Park</h5>
+              <p class="card-text small">Large green park in the city center with walking trails and colonial-era buildings.</p>
+              <a class="btn btn-sm btn-outline-primary" href="file:///C:/Users/bijil/OneDrive/Desktop/city.html#map" onclick="focusMap(12.9763,77.5929)">Show on map</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-4">
+          <article class="card h-100">
+            <img src="./Your Favorite City_files/368-800x600.jpg" class="card-img-top" alt="Attraction 3">
+            <div class="card-body">
+              <h5 class="card-title">Bangalore Palace</h5>
+              <p class="card-text small">A Tudor-style historical palace open to visitors, known for its grand architecture.</p>
+              <a class="btn btn-sm btn-outline-primary" href="file:///C:/Users/bijil/OneDrive/Desktop/city.html#map" onclick="focusMap(12.9980,77.5928)">Show on map</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESTAURANTS -->
+    <section id="restaurants" class="mb-5">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <div>
+          <h2 class="h4 mb-0">Restaurants &amp; Cafés</h2>
+          <small class="text-muted">Cuisine, ratings and location</small>
+        </div>
+        <div>
+          <div class="d-flex gap-2">
+            <select id="cuisineFilter" class="form-select form-select-sm" style="width:160px" onchange="filterRestaurants()">
+              <option value="all">All cuisines</option>
+              <option value="south">South Indian</option>
+              <option value="multi">Multi-cuisine</option>
+              <option value="cafe">Café</option>
+            </select>
+            <input id="searchRest" oninput="filterRestaurants()" class="form-control form-control-sm" placeholder="Search name" style="width:200px">
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-3" id="restaurantsList">
+        <!-- Restaurant example cards -->
+        <div class="col-md-4 restaurant-card" data-cuisine="south" data-name="mTR">
+          <div class="card h-100">
+            <img src="./Your Favorite City_files/443-800x600.jpg" class="card-img-top" alt="Restaurant 1">
+            <div class="card-body">
+              <h5 class="card-title mb-1">MTR</h5>
+              <div class="small text-muted mb-2">South Indian • ★★★★☆</div>
+              <p class="small">Classic dosa, idli &amp; thali place known for authenticity.</p>
+              <a class="btn btn-sm btn-outline-primary" href="file:///C:/Users/bijil/OneDrive/Desktop/city.html#map" onclick="focusMap(12.9762,77.5926)">View</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 restaurant-card" data-cuisine="multi" data-name="theOnlyPlace">
+          <div class="card h-100">
+            <img src="./Your Favorite City_files/311-800x600.jpg" class="card-img-top" alt="Restaurant 2">
+            <div class="card-body">
+              <h5 class="card-title mb-1">The Only Place</h5>
+              <div class="small text-muted mb-2">Multi-cuisine • ★★★★☆</div>
+              <p class="small">Steaks and continental favorites in a cozy setting.</p>
+              <a class="btn btn-sm btn-outline-primary" href="file:///C:/Users/bijil/OneDrive/Desktop/city.html#map" onclick="focusMap(12.9856,77.6053)">View</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 restaurant-card" data-cuisine="cafe" data-name="cafe-beyond">
+          <div class="card h-100">
+            <img src="./Your Favorite City_files/511-800x600.jpg" class="card-img-top" alt="Restaurant 3">
+            <div class="card-body">
+              <h5 class="card-title mb-1">Cafe Beyond</h5>
+              <div class="small text-muted mb-2">Café • ★★★★☆</div>
+              <p class="small">Great coffee, desserts and a relaxed atmosphere.</p>
+              <a class="btn btn-sm btn-outline-primary" href="file:///C:/Users/bijil/OneDrive/Desktop/city.html#map" onclick="focusMap(12.9716,77.5946)">View</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- THINGS TO DO -->
+    <section id="things" class="mb-5">
+      <div class="d-flex align-items-center mb-3">
+        <h2 class="h4 mb-0">Things to Do</h2>
+        <small class="text-muted ms-3">Parks, shopping, entertainment</small>
+      </div>
+
+      <div class="row">
+        <div class="col-md-6">
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item"><span class="chip">Park</span>Stroll &amp; picnic at Cubbon Park</li>
+            <li class="list-group-item"><span class="chip">Shopping</span>Explore local markets at Commercial Street</li>
+            <li class="list-group-item"><span class="chip">Nightlife</span>Dine &amp; hang out in Indiranagar</li>
+            <li class="list-group-item"><span class="chip">Culture</span>Visit museums and performance venues</li>
+          </ul>
+        </div>
+        <div class="col-md-6">
+          <div class="ratio ratio-16x9 map-wrapper" id="map">
+            <!-- OpenStreetMap embed centered on sample coordinates (Bengaluru). Replace if desired. -->
+            <iframe id="osm" src="./Your Favorite City_files/embed.html" style="border:0;width:100%;height:100%"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOCAL EVENTS -->
+    <section id="events" class="mb-5">
+      <div class="d-flex align-items-center mb-3">
+        <h2 class="h4 mb-0">Local Events &amp; Festivals</h2>
+        <small class="text-muted ms-3">Annual events, concerts and community festivals</small>
+      </div>
+
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="border p-3 rounded">
+            <h5 class="mb-1">Flower Show (Dec)</h5>
+            <p class="small text-muted mb-2">Annual horticulture event at Lalbagh</p>
+            <p class="small">Exhibits, competitions and guided walks. Great for families and photographers.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="border p-3 rounded">
+            <h5 class="mb-1">Music &amp; Cultural Fest (Feb)</h5>
+            <p class="small text-muted mb-2">Live music, performances and food stalls across multiple venues</p>
+            <p class="small">Check official schedules for dates and ticketing info.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / BOOKINGS -->
+    <section id="contact" class="mb-5">
+      <div class="d-flex align-items-center mb-3">
+        <h2 class="h4 mb-0">Contact &amp; Bookings</h2>
+        <small class="text-muted ms-3">Local tours, hotels and emergency contacts</small>
+      </div>
+
+      <div class="row g-3">
+        <div class="col-md-6">
+          <form id="contactForm" onsubmit="event.preventDefault(); alert(&#39;Contact submitted (demo).&#39;);">
+            <div class="mb-2">
+              <label class="form-label small">Name</label>
+              <input class="form-control form-control-sm" required="">
+            </div>
+            <div class="mb-2">
+              <label class="form-label small">Email</label>
+              <input type="email" class="form-control form-control-sm" required="">
+            </div>
+            <div class="mb-2">
+              <label class="form-label small">Message</label>
+              <textarea rows="3" class="form-control form-control-sm" required=""></textarea>
+            </div>
+            <div class="d-flex gap-2">
+              <button type="submit" class="btn btn-primary btn-sm">Send</button>
+              <button type="reset" class="btn btn-outline-secondary btn-sm">Reset</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="col-md-6">
+          <div class="p-3 rounded border">
+            <h6 class="mb-2">Tour Operators &amp; Hotels</h6>
+            <ul class="mb-1 small">
+              <li>City Tours Co — bookings@example.com — +91 80 XXXXXXXX</li>
+              <li>StayComfort Hotels — reservations@stay.com — +91 80 XXXXXXXX</li>
+            </ul>
+            <p class="small text-muted mb-0">For emergencies call local emergency numbers. For official tourism info visit the city's tourism website.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-white border-top py-3">
+    <div class="container d-flex justify-content-between align-items-center">
+      <small class="text-muted">© <span id="year"></span> MyCityGuide — Demo Project</small>
+      <div>
+        <a href="file:///C:/Users/bijil/OneDrive/Desktop/city.html#" class="link-secondary small me-2">Privacy</a>
+        <a href="file:///C:/Users/bijil/OneDrive/Desktop/city.html#" class="link-secondary small">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS + dependencies -->
+  <script src="./Your Favorite City_files/bootstrap.bundle.min.js.download"></script>
+
+  <script>
+    // small helpers
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Filter restaurants by cuisine and name
+    function filterRestaurants() {
+      const filter = document.getElementById('cuisineFilter').value;
+      const text = (document.getElementById('searchRest').value || '').toLowerCase();
+      const cards = document.querySelectorAll('.restaurant-card');
+
+      cards.forEach(card => {
+        const cuisine = card.getAttribute('data-cuisine') || '';
+        const name = card.getAttribute('data-name') || '';
+        const matchesCuisine = (filter === 'all') || (filter === cuisine);
+        const matchesText = name.toLowerCase().includes(text) || card.innerText.toLowerCase().includes(text);
+        card.style.display = (matchesCuisine && matchesText) ? '' : 'none';
+      });
+    }
+
+    // Focus map by changing iframe src to use new marker coordinates (OpenStreetMap parameters)
+    function focusMap(lat, lon) {
+      // Build a small bbox around the lat,lon to center map nicely
+      const delta = 0.015;
+      const left = (lon - delta).toFixed(6);
+      const bottom = (lat - delta).toFixed(6);
+      const right = (lon + delta).toFixed(6);
+      const top = (lat + delta).toFixed(6);
+      const src = https://www.openstreetmap.org/export/embed.html?bbox=${left}%2C${bottom}%2C${right}%2C${top}&layer=mapnik&marker=${lat}%2C${lon};
+      document.getElementById('osm').src = src;
+      // Smooth scroll to map if needed
+      document.getElementById('map').scrollIntoView({ behavior:'smooth', block:'center' });
+    }
+
+    // Optional: prefill some values or initialize state
+    filterRestaurants();
+  </script>
+
+</body></html>
